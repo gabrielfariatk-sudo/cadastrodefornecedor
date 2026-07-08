@@ -1,0 +1,67 @@
+/* === Design tokens === */
+:root {
+  /* Primary (roxo) */
+  --color-primary: #534AB7;
+  --color-primary-bg: #EEEDFE;
+  --color-primary-dark: #3d36a0;
+
+  /* Action (coral) */
+  --color-action: #D85A30;
+  --color-action-hover: #c04e28;
+
+  /* Danger */
+  --color-danger: #E24B4A;
+  --color-danger-hover: #cc3a39;
+
+  /* Neutrals */
+  --color-bg: #f5f5f5;
+  --color-surface: #ffffff;
+  --color-text: #1a1a1a;
+  --color-text-muted: #6b7280;
+  --color-border: #e0e0e0;
+
+  /* Sidebar */
+  --sidebar-width: 220px;
+
+  /* Radius */
+  --radius: 8px;
+
+  /* Font */
+  --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans',
+    'Helvetica Neue', sans-serif;
+  --font-size-title: 22px;
+  --font-size-base: 14px;
+  --font-size-sm: 12px;
+}
+
+/* === Reset & base === */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
